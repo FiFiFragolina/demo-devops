@@ -1,11 +1,11 @@
-package com.example.usercrud.repository;
+package com.example.user_crud.repository;
 import com.example.usercrud.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 import java.util.Optional;
 import java.util.List;
 @Repository
-public interface UserRepository extends JpaRepository<User, Long> {
+public interface UserRepository<User> extends JpaRepository<User, Long> {
     // Recherche par email
     Optional<User> findByEmail(String email);
     // Vérifie si un email existe

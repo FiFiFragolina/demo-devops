@@ -1,4 +1,4 @@
-package com.example.usercrud.service;
+package com.example.user_crud.service;
 
 import com.example.usercrud.model.User;
 import com.example.usercrud.repository.UserRepository;
